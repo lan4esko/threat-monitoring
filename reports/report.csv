@@ -1,0 +1,6 @@
+﻿ip,source,total_events,alert_count,dns_count,vt_status,vt_malicious,vt_suspicious,risk_score,risk_level,action,notification,mode
+203.0.113.26,suricata,9,5,4,demo_fixture,5,2,96,critical,simulated_block_and_notify,console_only,demo
+203.0.113.25,suricata,4,1,3,demo_fixture,5,0,60,high,notify,console_only,demo
+198.51.100.10,suricata,3,3,0,demo_fixture,1,0,32,medium,warning,not_required,demo
+8.8.8.8,suricata,5,0,5,demo_fixture,0,0,20,low,log_only,not_required,demo
+192.0.2.20,suricata,2,2,0,demo_fixture,0,0,16,low,log_only,not_required,demo

@@ -1,0 +1,7 @@
+{
+    "192.0.2.20": {"vt_malicious": 0, "vt_suspicious": 0},
+    "198.51.100.10": {"vt_malicious": 1, "vt_suspicious": 0},
+    "203.0.113.25": {"vt_malicious": 5, "vt_suspicious": 0},
+    "203.0.113.26": {"vt_malicious": 5, "vt_suspicious": 2},
+    "8.8.8.8": {"vt_malicious": 0, "vt_suspicious": 0}
+}

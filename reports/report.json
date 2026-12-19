@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "mode": "demo",
+    "log_file": "eve.json",
+    "log_status": "success",
+    "event_count": 24,
+    "candidate_count": 5,
+    "dns_threshold": 5,
+    "vt_success_count": 0,
+    "note": "Логи из поставки искусственные. Оценка риска эвристическая, не доказательство вредоносности."
+  },
+  "threats": [
+    {
+      "ip": "203.0.113.26",
+      "total_events": 9,
+      "alert_count": 5,
+      "dns_count": 4,
+      "source": "suricata",
+      "vt_status": "demo_fixture",
+      "vt_malicious": 5,
+      "vt_suspicious": 2,
+      "risk_score": 96,
+      "risk_level": "critical",
+      "action": "simulated_block_and_notify",
+      "notification": "console_only",
+      "mode": "demo"
+    },
+    {
+      "ip": "203.0.113.25",
+      "total_events": 4,
+      "alert_count": 1,
+      "dns_count": 3,
+      "source": "suricata",
+      "vt_status": "demo_fixture",
+      "vt_malicious": 5,
+      "vt_suspicious": 0,
+      "risk_score": 60,
+      "risk_level": "high",
+      "action": "notify",
+      "notification": "console_only",
+      "mode": "demo"
+    },
+    {
+      "ip": "198.51.100.10",
+      "total_events": 3,
+      "alert_count": 3,
+      "dns_count": 0,
+      "source": "suricata",
+      "vt_status": "demo_fixture",
+      "vt_malicious": 1,
+      "vt_suspicious": 0,
+      "risk_score": 32,
+      "risk_level": "medium",
+      "action": "warning",
+      "notification": "not_required",
+      "mode": "demo"
+    },
+    {
+      "ip": "8.8.8.8",
+      "total_events": 5,
+      "alert_count": 0,
+      "dns_count": 5,
+      "source": "suricata",
+      "vt_status": "demo_fixture",
+      "vt_malicious": 0,
+      "vt_suspicious": 0,
+      "risk_score": 20,
+      "risk_level": "low",
+      "action": "log_only",
+      "notification": "not_required",
+      "mode": "demo"
+    },
+    {
+      "ip": "192.0.2.20",
+      "total_events": 2,
+      "alert_count": 2,
+      "dns_count": 0,
+      "source": "suricata",
+      "vt_status": "demo_fixture",
+      "vt_malicious": 0,
+      "vt_suspicious": 0,
+      "risk_score": 16,
+      "risk_level": "low",
+      "action": "log_only",
+      "notification": "not_required",
+      "mode": "demo"
+    }
+  ]
+}

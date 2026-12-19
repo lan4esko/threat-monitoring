@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "mode": "live",
+    "log_file": "eve.json",
+    "log_status": "success",
+    "event_count": 24,
+    "candidate_count": 5,
+    "dns_threshold": 5,
+    "vt_success_count": 0,
+    "note": "Логи из поставки искусственные. Оценка риска эвристическая, не доказательство вредоносности."
+  },
+  "threats": [
+    {
+      "ip": "203.0.113.26",
+      "total_events": 9,
+      "alert_count": 5,
+      "dns_count": 4,
+      "source": "suricata",
+      "vt_status": "non_public_ip",
+      "vt_malicious": null,
+      "vt_suspicious": null,
+      "risk_score": 56,
+      "risk_level": "high",
+      "action": "notify",
+      "notification": "console_only",
+      "mode": "live"
+    },
+    {
+      "ip": "198.51.100.10",
+      "total_events": 3,
+      "alert_count": 3,
+      "dns_count": 0,
+      "source": "suricata",
+      "vt_status": "non_public_ip",
+      "vt_malicious": null,
+      "vt_suspicious": null,
+      "risk_score": 24,
+      "risk_level": "low",
+      "action": "log_only",
+      "notification": "not_required",
+      "mode": "live"
+    },
+    {
+      "ip": "8.8.8.8",
+      "total_events": 5,
+      "alert_count": 0,
+      "dns_count": 5,
+      "source": "suricata",
+      "vt_status": "missing_key",
+      "vt_malicious": null,
+      "vt_suspicious": null,
+      "risk_score": 20,
+      "risk_level": "low",
+      "action": "log_only",
+      "notification": "not_required",
+      "mode": "live"
+    },
+    {
+      "ip": "203.0.113.25",
+      "total_events": 4,
+      "alert_count": 1,
+      "dns_count": 3,
+      "source": "suricata",
+      "vt_status": "non_public_ip",
+      "vt_malicious": null,
+      "vt_suspicious": null,
+      "risk_score": 20,
+      "risk_level": "low",
+      "action": "log_only",
+      "notification": "not_required",
+      "mode": "live"
+    },
+    {
+      "ip": "192.0.2.20",
+      "total_events": 2,
+      "alert_count": 2,
+      "dns_count": 0,
+      "source": "suricata",
+      "vt_status": "non_public_ip",
+      "vt_malicious": null,
+      "vt_suspicious": null,
+      "risk_score": 16,
+      "risk_level": "low",
+      "action": "log_only",
+      "notification": "not_required",
+      "mode": "live"
+    }
+  ]
+}

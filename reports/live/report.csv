@@ -1,0 +1,6 @@
+﻿ip,source,total_events,alert_count,dns_count,vt_status,vt_malicious,vt_suspicious,risk_score,risk_level,action,notification,mode
+203.0.113.26,suricata,9,5,4,non_public_ip,,,56,high,notify,console_only,live
+198.51.100.10,suricata,3,3,0,non_public_ip,,,24,low,log_only,not_required,live
+8.8.8.8,suricata,5,0,5,missing_key,,,20,low,log_only,not_required,live
+203.0.113.25,suricata,4,1,3,non_public_ip,,,20,low,log_only,not_required,live
+192.0.2.20,suricata,2,2,0,non_public_ip,,,16,low,log_only,not_required,live

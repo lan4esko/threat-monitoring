@@ -1,0 +1,11 @@
+.env
+config.json
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+logs/*.log
+.vscode/
+/*.txt
+!/requirements.txt
+!/LICENSE.txt

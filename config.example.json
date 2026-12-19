@@ -1,0 +1,15 @@
+{
+    "suricata_log": "data/eve.json",
+    "output_dir": "reports",
+    "log_path": "logs/monitor.log",
+    "suspicious_event_threshold": 5,
+    "request_timeout": 15,
+    "vt_requests_per_minute": 4,
+    "fallback_ips": ["8.8.8.8"],
+    "risk_weights": {
+        "alert": 8, "alerts_cap": 40,
+        "dns": 4, "dns_cap": 20,
+        "malicious": 8, "suspicious": 4, "vt_cap": 40
+    },
+    "risk_thresholds": {"medium": 25, "high": 50, "critical": 75}
+}
