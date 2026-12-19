@@ -6,7 +6,7 @@
     "event_count": 24,
     "candidate_count": 5,
     "dns_threshold": 5,
-    "vt_success_count": 0,
+    "vt_success_count": 1,
     "note": "Логи из поставки искусственные. Оценка риска эвристическая, не доказательство вредоносности."
   },
   "threats": [
@@ -46,9 +46,9 @@
       "alert_count": 0,
       "dns_count": 5,
       "source": "suricata",
-      "vt_status": "missing_key",
-      "vt_malicious": null,
-      "vt_suspicious": null,
+      "vt_status": "success",
+      "vt_malicious": 0,
+      "vt_suspicious": 0,
       "risk_score": 20,
       "risk_level": "low",
       "action": "log_only",
